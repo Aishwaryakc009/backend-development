@@ -1,0 +1,4 @@
+hi welcome for java tutorials 
+i am Aishwarya your tutor. 
+Lets read from a text file.
+Another line is added to this file
